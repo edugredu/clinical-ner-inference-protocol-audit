@@ -1,0 +1,56 @@
+project:
+  name: contextaugmner
+  seed_list: [13, 21, 34]
+
+datasets:
+  - name: distemist
+    train_path: data/processed/distemist/train.jsonl
+    dev_path: data/processed/distemist/dev.jsonl
+    test_path: data/processed/distemist/test.jsonl
+    labels: [ENFERMEDAD]
+  - name: symptemist
+    train_path: data/processed/symptemist/train.jsonl
+    dev_path: data/processed/symptemist/dev.jsonl
+    test_path: data/processed/symptemist/test.jsonl
+    labels: [SINTOMA]
+  - name: medprocner
+    train_path: data/processed/medprocner/train.jsonl
+    dev_path: data/processed/medprocner/dev.jsonl
+    test_path: data/processed/medprocner/test.jsonl
+    labels: [PROCEDIMIENTO]
+
+models:
+  teacher:
+    primary_20b: openai/gpt-oss-20b
+    primary_120b: openai/gpt-oss-120b
+    max_rationale_tokens: 25
+  student_s:
+    name_or_path: REPLACE_WITH_3B_MODEL
+    peft: qlora
+  student_m:
+    name_or_path: REPLACE_WITH_7B_8B_MODEL
+    peft: qlora
+
+training:
+  framework: huggingface_peft
+  learning_rate: 2.0e-4
+  epochs: 3
+  per_device_batch_size: 2
+  gradient_accumulation_steps: 8
+  max_source_tokens: 2048
+  max_target_tokens: 512
+
+experiment_grid:
+  rationale_regimes: [r0, r1, r2_20, r2_120, rdummy]
+  decoding_modes: [d0, d1]
+  schema_modes: [min, strict]
+
+inference:
+  d0:
+    temperature: 0.0
+    max_new_tokens: 512
+  d1:
+    backend: vllm
+    structured_output: json_schema
+    temperature: 0.0
+    max_new_tokens: 512

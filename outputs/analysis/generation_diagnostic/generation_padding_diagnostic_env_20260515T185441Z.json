@@ -1,0 +1,12 @@
+{
+  "cuda": {
+    "available": true,
+    "device_count": 1,
+    "device_name": "NVIDIA A100-SXM4-40GB",
+    "version": "12.6"
+  },
+  "platform": "Linux-6.8.0-59-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "torch": "2.7.1+cu126",
+  "transformers": "4.56.1"
+}

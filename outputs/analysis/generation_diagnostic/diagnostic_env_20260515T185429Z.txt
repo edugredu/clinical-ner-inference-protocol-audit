@@ -1,0 +1,14 @@
+=== Generation diagnostic ===
+partition=dgx
+nodelist=allen.iuii.ua.es
+nodename=allen.iuii.ua.es
+ts=20260515T185429Z
+git_commit=HEAD
+unknown
+git_tags_for_prereg=
+--- nvidia-smi -L ---
+GPU 0: NVIDIA A100-SXM4-40GB (UUID: GPU-60dd12f0-1d6f-da19-a903-bbe37256186f)
+--- python and library versions ---
+Python 3.12.3
+torch 2.7.1+cu126 cuda 12.6
+transformers 4.56.1

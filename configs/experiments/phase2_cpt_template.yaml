@@ -1,0 +1,28 @@
+project:
+  name: contextaugmner
+  description: Phase-2 CPT follow-up after selecting r2_best
+
+base_config: configs/experiments/phase1_public.yaml
+
+r2_best: r2_120
+
+students_cpt:
+  - name: llama_cpt_cima
+    model: REPLACE_WITH_CPT_CHECKPOINT
+  - name: llama_cpt_fda
+    model: REPLACE_WITH_CPT_CHECKPOINT
+  - name: llama_cpt_cima_fda
+    model: REPLACE_WITH_CPT_CHECKPOINT
+
+regimes: [r0, r2_120]
+seeds: [13]
+
+decoding:
+  d0:
+    temperature: 0.0
+    max_new_tokens: 512
+  d1:
+    backend: vllm_structured
+    schema_mode: strict
+    temperature: 0.0
+    max_new_tokens: 512

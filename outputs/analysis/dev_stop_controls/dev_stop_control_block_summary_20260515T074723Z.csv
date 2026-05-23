@@ -1,0 +1,37 @@
+condition,condition_label,dataset,dataset_label,model,model_label,n_seeds,mean_f1,sd_f1,requested_batch_size,effective_batch_size,padding_side
+r0normal,"R0-normal, right-pad bs=64",distemist,DisTEMIST,llama3b,Llama-3B,3,0.5969333333333333,0.016513428878743887,64,64,right/default
+r0normal,"R0-normal, right-pad bs=64",distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.6899000000000001,0.03438938789801295,64,64,right/default
+r0normal,"R0-normal, right-pad bs=64",medprocner,MedProcNER,llama3b,Llama-3B,3,0.5644333333333332,0.04738526493893784,64,64,right/default
+r0normal,"R0-normal, right-pad bs=64",medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.6138333333333333,0.13994192843223696,64,64,right/default
+r0normal,"R0-normal, right-pad bs=64",symptemist,SympTEMIST,llama3b,Llama-3B,3,0.5412,0.02507349197858165,64,64,right/default
+r0normal,"R0-normal, right-pad bs=64",symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.6584,0.0060257779580730865,64,64,right/default
+batchone,R0 batch-one execution,distemist,DisTEMIST,llama3b,Llama-3B,3,0.7211333333333334,0.0007571877794400166,1,1,right/default
+batchone,R0 batch-one execution,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.7204,0.004161730409336952,1,1,right/default
+batchone,R0 batch-one execution,medprocner,MedProcNER,llama3b,Llama-3B,3,0.7115333333333335,0.005918051481132361,1,1,right/default
+batchone,R0 batch-one execution,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.7143666666666667,0.0012013880860627059,1,1,right/default
+batchone,R0 batch-one execution,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.6735666666666668,0.003842308333974924,1,1,right/default
+batchone,R0 batch-one execution,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.6607333333333334,0.006169548875998416,1,1,right/default
+online_stop,R0 online stop (effective batch-one),distemist,DisTEMIST,llama3b,Llama-3B,3,0.7211333333333334,0.0007571877794400166,64,1,right/default
+online_stop,R0 online stop (effective batch-one),distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.7204,0.004161730409336952,64,1,right/default
+online_stop,R0 online stop (effective batch-one),medprocner,MedProcNER,llama3b,Llama-3B,3,0.7115333333333335,0.005918051481132361,64,1,right/default
+online_stop,R0 online stop (effective batch-one),medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.7143666666666667,0.0012013880860627059,64,1,right/default
+online_stop,R0 online stop (effective batch-one),symptemist,SympTEMIST,llama3b,Llama-3B,3,0.6735666666666668,0.003842308333974924,64,1,right/default
+online_stop,R0 online stop (effective batch-one),symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.6609666666666666,0.006375996654118713,64,1,right/default
+offline_truncate,R0 offline truncation,distemist,DisTEMIST,llama3b,Llama-3B,3,0.5966,0.016815469068687892,64,64,right/default
+offline_truncate,R0 offline truncation,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.6899000000000001,0.03438938789801295,64,64,right/default
+offline_truncate,R0 offline truncation,medprocner,MedProcNER,llama3b,Llama-3B,3,0.5644333333333332,0.04738526493893784,64,64,right/default
+offline_truncate,R0 offline truncation,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.6138333333333333,0.13994192843223696,64,64,right/default
+offline_truncate,R0 offline truncation,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.5408666666666667,0.024503333106606778,64,64,right/default
+offline_truncate,R0 offline truncation,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.6586,0.006187891401761989,64,64,right/default
+matched_stop_trunc,R0 matched stop/truncation,distemist,DisTEMIST,llama3b,Llama-3B,3,0.7208666666666668,0.001026320287889372,64,1,right/default
+matched_stop_trunc,R0 matched stop/truncation,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.7204,0.004161730409336952,64,1,right/default
+matched_stop_trunc,R0 matched stop/truncation,medprocner,MedProcNER,llama3b,Llama-3B,3,0.7115333333333335,0.005918051481132361,64,1,right/default
+matched_stop_trunc,R0 matched stop/truncation,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.7143666666666667,0.0012013880860627059,64,1,right/default
+matched_stop_trunc,R0 matched stop/truncation,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.6735666666666668,0.003842308333974924,64,1,right/default
+matched_stop_trunc,R0 matched stop/truncation,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.6609666666666666,0.006375996654118713,64,1,right/default
+leftpad64,R0 left-pad bs=64,distemist,DisTEMIST,llama3b,Llama-3B,3,0.7194666666666666,0.0029838453936712737,64,64,left
+leftpad64,R0 left-pad bs=64,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.7202333333333334,0.004250098038084957,64,64,left
+leftpad64,R0 left-pad bs=64,medprocner,MedProcNER,llama3b,Llama-3B,3,0.7127,0.006060528029800729,64,64,left
+leftpad64,R0 left-pad bs=64,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.7143999999999999,0.0005291502622129227,64,64,left
+leftpad64,R0 left-pad bs=64,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.6742666666666667,0.001965536398374051,64,64,left
+leftpad64,R0 left-pad bs=64,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.6581333333333333,0.00461880215351701,64,64,left

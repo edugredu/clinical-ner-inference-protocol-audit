@@ -1,0 +1,5 @@
+contrast_id,contrast_label,split,n_clusters,mean_delta_f1,ci_lo_95,ci_hi_95
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),dev,6,0.0001277777777777761,-0.0005111111111110919,0.001049999999999977
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),test,6,0.0002555555555555521,-0.0004888888888888906,0.000844444444444444
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),dev,6,-8.888888888888527e-05,-0.0004888888888888967,0.00026666666666666196
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),test,6,0.0007500000000000162,4.999999999999453e-05,0.0013000000000000234

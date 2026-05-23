@@ -1,0 +1,37 @@
+contrast_id,contrast_label,dataset,dataset_label,model,model_label,n_seeds,mean_delta_f1,sd_delta_f1
+batchone_minus_r0normal,Batch-one $-$ R0-normal,distemist,DisTEMIST,llama3b,Llama-3B,3,0.12419999999999998,0.01697881032345902
+batchone_minus_r0normal,Batch-one $-$ R0-normal,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.03049999999999997,0.03224701536576682
+batchone_minus_r0normal,Batch-one $-$ R0-normal,medprocner,MedProcNER,llama3b,Llama-3B,3,0.1471,0.04149493945049205
+batchone_minus_r0normal,Batch-one $-$ R0-normal,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.10053333333333332,0.14104021885027454
+batchone_minus_r0normal,Batch-one $-$ R0-normal,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.13236666666666663,0.026723834555193077
+batchone_minus_r0normal,Batch-one $-$ R0-normal,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.0023333333333333726,0.0001527525231652263
+leftpad64_minus_batchone,Left-pad bs=64 $-$ batch-one,distemist,DisTEMIST,llama3b,Llama-3B,3,-0.001666666666666668,0.0022278539748676034
+leftpad64_minus_batchone,Left-pad bs=64 $-$ batch-one,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,-0.0001666666666666483,0.0023459184413216804
+leftpad64_minus_batchone,Left-pad bs=64 $-$ batch-one,medprocner,MedProcNER,llama3b,Llama-3B,3,0.0011666666666666492,0.00557703624995687
+leftpad64_minus_batchone,Left-pad bs=64 $-$ batch-one,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,3.333333333332966e-05,0.001715614564327734
+leftpad64_minus_batchone,Left-pad bs=64 $-$ batch-one,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.0007000000000000339,0.002645751311064593
+leftpad64_minus_batchone,Left-pad bs=64 $-$ batch-one,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,-0.0025999999999999726,0.002515949125081804
+leftpad64_minus_r0normal,Left-pad bs=64 $-$ R0-normal,distemist,DisTEMIST,llama3b,Llama-3B,3,0.12253333333333331,0.01835383701936278
+leftpad64_minus_r0normal,Left-pad bs=64 $-$ R0-normal,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.030333333333333323,0.0345301800362137
+leftpad64_minus_r0normal,Left-pad bs=64 $-$ R0-normal,medprocner,MedProcNER,llama3b,Llama-3B,3,0.14826666666666666,0.04472989306194827
+leftpad64_minus_r0normal,Left-pad bs=64 $-$ R0-normal,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.10056666666666665,0.13941751444253098
+leftpad64_minus_r0normal,Left-pad bs=64 $-$ R0-normal,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.13306666666666667,0.024532903075937255
+leftpad64_minus_r0normal,Left-pad bs=64 $-$ R0-normal,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,-0.00026666666666660027,0.0023755701070128778
+matched_stop_trunc_minus_batchone,Matched stop/truncation $-$ batch-one,distemist,DisTEMIST,llama3b,Llama-3B,3,-0.0002666666666666743,0.00046188021535171385
+matched_stop_trunc_minus_batchone,Matched stop/truncation $-$ batch-one,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.0,0.0
+matched_stop_trunc_minus_batchone,Matched stop/truncation $-$ batch-one,medprocner,MedProcNER,llama3b,Llama-3B,3,0.0,0.0
+matched_stop_trunc_minus_batchone,Matched stop/truncation $-$ batch-one,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.0,0.0
+matched_stop_trunc_minus_batchone,Matched stop/truncation $-$ batch-one,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.0,0.0
+matched_stop_trunc_minus_batchone,Matched stop/truncation $-$ batch-one,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.00023333333333330764,0.00020816659994659034
+offline_truncate_minus_batchone,Offline truncation $-$ batch-one,distemist,DisTEMIST,llama3b,Llama-3B,3,-0.12453333333333332,0.017263062686943238
+offline_truncate_minus_batchone,Offline truncation $-$ batch-one,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,-0.03049999999999997,0.03224701536576682
+offline_truncate_minus_batchone,Offline truncation $-$ batch-one,medprocner,MedProcNER,llama3b,Llama-3B,3,-0.1471,0.04149493945049205
+offline_truncate_minus_batchone,Offline truncation $-$ batch-one,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,-0.10053333333333332,0.14104021885027454
+offline_truncate_minus_batchone,Offline truncation $-$ batch-one,symptemist,SympTEMIST,llama3b,Llama-3B,3,-0.13269999999999996,0.026171167341179077
+offline_truncate_minus_batchone,Offline truncation $-$ batch-one,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,-0.0021333333333333204,0.00011547005383791243
+online_stop_minus_batchone,Online stop $-$ batch-one,distemist,DisTEMIST,llama3b,Llama-3B,3,0.0,0.0
+online_stop_minus_batchone,Online stop $-$ batch-one,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,3,0.0,0.0
+online_stop_minus_batchone,Online stop $-$ batch-one,medprocner,MedProcNER,llama3b,Llama-3B,3,0.0,0.0
+online_stop_minus_batchone,Online stop $-$ batch-one,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,3,0.0,0.0
+online_stop_minus_batchone,Online stop $-$ batch-one,symptemist,SympTEMIST,llama3b,Llama-3B,3,0.0,0.0
+online_stop_minus_batchone,Online stop $-$ batch-one,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,3,0.00023333333333330764,0.00020816659994659034

@@ -1,0 +1,5 @@
+feature,metric,n,spearman_rho
+Text length,Delta recall,4500,0.06439612532587062
+Text length,Delta F1,4500,0.047241121221602476
+Gold mentions,Delta recall,4500,0.06534963012675526
+Gold mentions,Delta F1,4500,0.059121459712796504

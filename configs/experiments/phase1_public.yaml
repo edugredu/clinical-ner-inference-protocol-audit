@@ -1,0 +1,82 @@
+project:
+  name: contextaugmner
+  description: Dual-teacher rationale pipeline with public <=8B students
+
+seeds: [13]
+
+paths:
+  processed_root: data/processed
+  manifest: data/manifests/teacher_train_dev_manifest.jsonl
+  teacher_outputs:
+    r2_20: data/teacher_outputs/r2_20_full_final_20260226.q2.jsonl
+    r2_120: data/teacher_outputs/r2_120_full_final_20260226.q2.jsonl
+  variants_root: data/variants
+  outputs_root: outputs/runs
+
+datasets:
+  - name: distemist
+    train_path: data/processed/distemist/train.jsonl
+    dev_path: data/processed/distemist/dev.jsonl
+    test_path: data/processed/distemist/test.jsonl
+    labels: [ENFERMEDAD]
+  - name: symptemist
+    train_path: data/processed/symptemist/train.jsonl
+    dev_path: data/processed/symptemist/dev.jsonl
+    test_path: data/processed/symptemist/test.jsonl
+    labels: [SINTOMA]
+  - name: medprocner
+    train_path: data/processed/medprocner/train.jsonl
+    dev_path: data/processed/medprocner/dev.jsonl
+    test_path: data/processed/medprocner/test.jsonl
+    labels: [PROCEDIMIENTO]
+
+teachers:
+  primary_20b: openai/gpt-oss-20b
+  primary_120b: openai/gpt-oss-120b
+  rationale_language: es
+  max_rationale_tokens: 25
+
+students:
+  phase1:
+    - name: llama32_3b_instruct
+      model: meta-llama/Llama-3.2-3B-Instruct
+    - name: qwen25_7b_instruct
+      model: Qwen/Qwen2.5-7B-Instruct
+
+regimes: [r0, r1, r2_20, r2_120, rdummy]
+
+decoding:
+  d0:
+    temperature: 0.0
+    max_new_tokens: 512
+  d1:
+    backend: vllm_structured
+    schema_mode: strict
+    temperature: 0.0
+    max_new_tokens: 512
+
+slurm:
+  teacher_generate:
+    partition: gpu
+    gpus: 1
+    cpus: 8
+    mem_gb: 64
+    walltime: "24:00:00"
+  student_train:
+    partition: gpu
+    gpus: 1
+    cpus: 8
+    mem_gb: 64
+    walltime: "24:00:00"
+  student_infer:
+    partition: gpu
+    gpus: 1
+    cpus: 8
+    mem_gb: 64
+    walltime: "12:00:00"
+  cpt:
+    partition: gpu
+    gpus: 4
+    cpus: 16
+    mem_gb: 128
+    walltime: "48:00:00"

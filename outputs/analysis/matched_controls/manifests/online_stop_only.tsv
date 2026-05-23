@@ -1,0 +1,55 @@
+experiment	dataset	model	seed	r0_infer_run_id	r1_auxstop_run_id	checkpoint_model_path	variant_root	config_path	prompt_version	backend	decoding	temperature	max_new_tokens	chunk_max_chars	chunk_overlap_chars	batch_size	postprocess_mode	auxstop_delimiter	output_format	matched_stop_only	disable_matched_stop_auto_truncation	pre_parse_truncate_delimiter	run_id	skip_existing	eligible	reason
+online_stop_only	medprocner	qwen3b	0	train_medprocner_opt1_r0_seed0_infer	train_medprocner_opt1_r1_auxstop_seed0_infer	[adapter path redacted]	data/variants/medprocner/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_medprocner_opt1_r0_qwen3b_seed0_infer_r0stop_only	1	True	ok
+online_stop_only	medprocner	qwen3b	1	train_medprocner_opt1_r0_seed1_infer	train_medprocner_opt1_r1_auxstop_seed1_infer	[adapter path redacted]	data/variants/medprocner/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_medprocner_opt1_r0_qwen3b_seed1_infer_r0stop_only	1	True	ok
+online_stop_only	medprocner	qwen3b	2	train_medprocner_opt1_r0_seed2_infer	train_medprocner_opt1_r1_auxstop_seed2_infer	[adapter path redacted]	data/variants/medprocner/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_medprocner_opt1_r0_qwen3b_seed2_infer_r0stop_only	1	True	ok
+online_stop_only	medprocner	llama3b	0	train_medprocner_opt1_r0_llama3b_seed0_infer_r0	train_medprocner_opt1_r1_llama3b_seed0_infer_r1_auxstop	[adapter path redacted]	data/variants/medprocner/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_medprocner_opt1_r0_llama3b_seed0_infer_r0stop_only	1	True	ok
+online_stop_only	medprocner	llama3b	1	train_medprocner_opt1_r0_llama3b_seed1_infer_r0	train_medprocner_opt1_r1_llama3b_seed1_infer_r1_auxstop	[adapter path redacted]	data/variants/medprocner/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_medprocner_opt1_r0_llama3b_seed1_infer_r0stop_only	1	True	ok
+online_stop_only	medprocner	llama3b	2	train_medprocner_opt1_r0_llama3b_seed2_infer_r0	train_medprocner_opt1_r1_llama3b_seed2_infer_r1_auxstop	[adapter path redacted]	data/variants/medprocner/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_medprocner_opt1_r0_llama3b_seed2_infer_r0stop_only	1	True	ok
+online_stop_only	symptemist	qwen3b	0	train_symptemist_opt1_r0_qwen3b_seed0_infer	train_symptemist_opt1_r1_auxstop_qwen3b_seed0_infer	[adapter path redacted]	data/variants/symptemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_symptemist_opt1_r0_qwen3b_seed0_infer_r0stop_only	1	True	ok
+online_stop_only	symptemist	qwen3b	1	train_symptemist_opt1_r0_qwen3b_seed1_infer	train_symptemist_opt1_r1_auxstop_qwen3b_seed1_infer	[adapter path redacted]	data/variants/symptemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_symptemist_opt1_r0_qwen3b_seed1_infer_r0stop_only	1	True	ok
+online_stop_only	symptemist	qwen3b	2	train_symptemist_opt1_r0_qwen3b_seed2_infer	train_symptemist_opt1_r1_auxstop_qwen3b_seed2_infer	[adapter path redacted]	data/variants/symptemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_symptemist_opt1_r0_qwen3b_seed2_infer_r0stop_only	1	True	ok
+online_stop_only	symptemist	llama3b	0	train_symptemist_opt1_r0_llama3b_seed0_infer_r0	train_symptemist_opt1_r1_llama3b_seed0_infer_r1_auxstop	[adapter path redacted]	data/variants/symptemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_symptemist_opt1_r0_llama3b_seed0_infer_r0stop_only	1	True	ok
+online_stop_only	symptemist	llama3b	1	train_symptemist_opt1_r0_llama3b_seed1_infer_r0	train_symptemist_opt1_r1_llama3b_seed1_infer_r1_auxstop	[adapter path redacted]	data/variants/symptemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_symptemist_opt1_r0_llama3b_seed1_infer_r0stop_only	1	True	ok
+online_stop_only	symptemist	llama3b	2	train_symptemist_opt1_r0_llama3b_seed2_infer_r0	train_symptemist_opt1_r1_llama3b_seed2_infer_r1_auxstop	[adapter path redacted]	data/variants/symptemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_symptemist_opt1_r0_llama3b_seed2_infer_r0stop_only	1	True	ok
+online_stop_only	distemist	qwen3b	0	train_distemist_opt1_r0_qwen3b_seed0_infer	train_distemist_opt1_r1_auxstop_qwen3b_seed0_infer	[adapter path redacted]	data/variants/distemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_distemist_opt1_r0_qwen3b_seed0_infer_r0stop_only	1	True	ok
+online_stop_only	distemist	qwen3b	1	train_distemist_opt1_r0_qwen3b_seed1_infer	train_distemist_opt1_r1_auxstop_qwen3b_seed1_infer	[adapter path redacted]	data/variants/distemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_distemist_opt1_r0_qwen3b_seed1_infer_r0stop_only	1	True	ok
+online_stop_only	distemist	qwen3b	2	train_distemist_opt1_r0_qwen3b_seed2_infer	train_distemist_opt1_r1_auxstop_qwen3b_seed2_infer	[adapter path redacted]	data/variants/distemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_distemist_opt1_r0_qwen3b_seed2_infer_r0stop_only	1	True	ok
+online_stop_only	distemist	llama3b	0	train_distemist_opt1_r0_llama3b_seed0_infer_r0	train_distemist_opt1_r1_llama3b_seed0_infer_r1_auxstop	[adapter path redacted]	data/variants/distemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_distemist_opt1_r0_llama3b_seed0_infer_r0stop_only	1	True	ok
+online_stop_only	distemist	llama3b	1	train_distemist_opt1_r0_llama3b_seed1_infer_r0	train_distemist_opt1_r1_llama3b_seed1_infer_r1_auxstop	[adapter path redacted]	data/variants/distemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_distemist_opt1_r0_llama3b_seed1_infer_r0stop_only	1	True	ok
+online_stop_only	distemist	llama3b	2	train_distemist_opt1_r0_llama3b_seed2_infer_r0	train_distemist_opt1_r1_llama3b_seed2_infer_r1_auxstop	[adapter path redacted]	data/variants/distemist/opt1_bracket_id_rationales/r0	configs/experiments/phase1_public.yaml	v1	transformers	d0	0.0	960	1800	200	64	strict_parse	"
+### RATIONALES
+"	opt1_bracket_id_rationales	1	1		train_distemist_opt1_r0_llama3b_seed2_infer_r0stop_only	1	True	ok

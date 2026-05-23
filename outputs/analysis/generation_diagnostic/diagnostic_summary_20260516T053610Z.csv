@@ -1,0 +1,4 @@
+condition,condition_label,n_prompts,mean_prompt_token_len,mean_padded_input_len,mean_final_position_attn_mask,fraction_first_token_expected_start,fraction_first_token_padlike,mean_first_token_top1_probability,mean_generated_token_count,empty_output_rate,malformed_output_rate
+batchone_no_padding,Batch-one (no padding),94,545.2978723404256,545.2978723404256,1.0,1.0,0.0,0.9999682136038517,3099.1382978723404,0.0,0.0
+rightpad64,"Right-pad, batch size 64",94,545.2978723404256,779.5425531914893,0.031914893617021274,1.0,0.0,0.5298621293078077,2295.148936170213,0.06382978723404255,0.0
+leftpad64,"Left-pad, batch size 64",94,545.2978723404256,779.5425531914893,1.0,1.0,0.0,0.9999674603025964,3153.074468085106,0.0,0.0

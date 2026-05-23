@@ -1,0 +1,7 @@
+condition,condition_label,requested_batch_size,effective_batch_size,padding_side,grand_mean_f1,delta_vs_r0normal,delta_vs_batchone
+r0normal,"R0-normal, right-pad bs=64",64,64,right/default,0.6107833333333333,,-0.08950555555555573
+batchone,R0 batch-one execution,1,1,right/default,0.7002888888888891,0.08950555555555573,
+online_stop,R0 online stop (effective batch-one),64,1,right/default,0.7003277777777779,0.08954444444444454,3.888888888881059e-05
+offline_truncate,R0 offline truncation,64,64,right/default,0.6107055555555555,-7.777777777784323e-05,-0.08958333333333357
+matched_stop_trunc,R0 matched stop/truncation,64,1,right/default,0.7002833333333335,0.08950000000000014,-5.555555555591951e-06
+leftpad64,R0 left-pad bs=64,64,64,left,0.6998666666666667,0.0890833333333334,-0.00042222222222232375

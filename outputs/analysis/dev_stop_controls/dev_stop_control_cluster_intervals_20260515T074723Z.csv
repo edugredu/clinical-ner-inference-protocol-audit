@@ -1,0 +1,7 @@
+contrast_id,contrast_label,n_clusters,mean_delta_f1,cluster_bootstrap_ci_low,cluster_bootstrap_ci_high
+batchone_minus_r0normal,Batch-one $-$ R0-normal,6,0.08950555555555556,0.04445555555555556,0.12925
+online_stop_minus_batchone,Online stop $-$ batch-one,6,3.888888888888461e-05,0.0,0.00011666666666665382
+offline_truncate_minus_batchone,Offline truncation $-$ batch-one,6,-0.0895833333333333,-0.13077777777777774,-0.04438888888888887
+matched_stop_trunc_minus_batchone,Matched stop/truncation $-$ batch-one,6,-5.555555555561115e-06,-0.00013333333333333716,0.00011666666666665382
+leftpad64_minus_r0normal,Left-pad bs=64 $-$ R0-normal,6,0.08908333333333333,0.04354444444444446,0.13018333333333332
+leftpad64_minus_batchone,Left-pad bs=64 $-$ batch-one,6,-0.00042222222222221273,-0.0015388888888888859,0.0005666666666666598

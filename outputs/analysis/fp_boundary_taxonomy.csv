@@ -1,0 +1,69 @@
+condition,label,dataset,model,seed,total_gold,total_pred,tp,boundary_fp,wrong_label_fp,disjoint_fp,duplicate
+r0_normal,R0-normal,distemist,llama3b,0,2598,1810,1317,297,0,196,0
+r0_normal,R0-normal,distemist,llama3b,1,2598,1529,1091,254,0,184,0
+r0_normal,R0-normal,distemist,llama3b,2,2598,1692,1205,280,0,207,0
+r0_normal,R0-normal,distemist,qwen3b,0,2598,2473,1768,398,0,307,0
+r0_normal,R0-normal,distemist,qwen3b,1,2598,2202,1568,337,0,297,0
+r0_normal,R0-normal,distemist,qwen3b,2,2598,2633,1833,431,0,369,0
+r0_normal,R0-normal,medprocner,llama3b,0,3619,3152,2289,557,0,306,0
+r0_normal,R0-normal,medprocner,llama3b,1,3619,2404,1748,426,0,230,0
+r0_normal,R0-normal,medprocner,llama3b,2,3619,2628,1834,506,0,288,0
+r0_normal,R0-normal,medprocner,qwen3b,0,3619,3406,2467,591,0,348,0
+r0_normal,R0-normal,medprocner,qwen3b,2,3619,3596,2611,630,0,355,0
+r0_normal,R0-normal,symptemist,llama3b,0,3104,2713,1695,487,0,531,0
+r0_normal,R0-normal,symptemist,llama3b,1,3104,2446,1574,435,0,437,0
+r0_normal,R0-normal,symptemist,llama3b,2,3104,2600,1638,455,0,507,0
+r0_normal,R0-normal,symptemist,qwen3b,0,3104,3108,1949,560,0,599,0
+r0_normal,R0-normal,symptemist,qwen3b,1,3104,3265,2031,588,0,646,0
+r0_normal,R0-normal,symptemist,qwen3b,2,3104,3295,2041,584,0,670,0
+r0_batch_one,R0 batch-one,distemist,llama3b,0,2598,2450,1783,402,0,265,0
+r0_batch_one,R0 batch-one,distemist,llama3b,1,2598,2497,1808,403,0,286,0
+r0_batch_one,R0 batch-one,distemist,llama3b,2,2598,2495,1789,416,0,290,0
+r0_batch_one,R0 batch-one,distemist,qwen3b,0,2598,2592,1861,412,0,319,0
+r0_batch_one,R0 batch-one,distemist,qwen3b,1,2598,2661,1868,432,0,361,0
+r0_batch_one,R0 batch-one,distemist,qwen3b,2,2598,2665,1851,433,0,381,0
+r0_batch_one,R0 batch-one,medprocner,llama3b,0,3619,3709,2729,639,0,341,0
+r0_batch_one,R0 batch-one,medprocner,llama3b,1,3619,3678,2699,649,0,330,0
+r0_batch_one,R0 batch-one,medprocner,llama3b,2,3619,3754,2725,664,0,365,0
+r0_batch_one,R0 batch-one,medprocner,qwen3b,0,3619,3727,2701,656,0,370,0
+r0_batch_one,R0 batch-one,medprocner,qwen3b,2,3619,3700,2697,637,0,366,0
+r0_batch_one,R0 batch-one,symptemist,llama3b,0,3104,3285,2095,577,0,613,0
+r0_batch_one,R0 batch-one,symptemist,llama3b,1,3104,3175,2087,553,0,535,0
+r0_batch_one,R0 batch-one,symptemist,llama3b,2,3104,3275,2109,558,0,608,0
+r0_batch_one,R0 batch-one,symptemist,qwen3b,0,3104,3208,2008,576,0,624,0
+r0_batch_one,R0 batch-one,symptemist,qwen3b,1,3104,3284,2035,593,0,656,0
+r0_batch_one,R0 batch-one,symptemist,qwen3b,2,3104,3274,2034,580,0,660,0
+pad_right_sorted,Pad right (varadero),distemist,llama3b,0,2598,1849,1340,308,0,201,0
+pad_right_sorted,Pad right (varadero),distemist,llama3b,1,2598,1508,1093,245,0,170,0
+pad_right_sorted,Pad right (varadero),distemist,llama3b,2,2598,1648,1187,269,0,192,0
+pad_right_sorted,Pad right (varadero),distemist,qwen3b,0,2598,2473,1778,392,0,303,0
+pad_right_sorted,Pad right (varadero),distemist,qwen3b,1,2598,2278,1597,370,0,311,0
+pad_right_sorted,Pad right (varadero),distemist,qwen3b,2,2598,2570,1791,414,0,365,0
+pad_right_sorted,Pad right (varadero),medprocner,llama3b,0,3619,3101,2267,550,0,284,0
+pad_right_sorted,Pad right (varadero),medprocner,llama3b,1,3619,2435,1766,441,0,228,0
+pad_right_sorted,Pad right (varadero),medprocner,llama3b,2,3619,2621,1840,493,0,288,0
+pad_right_sorted,Pad right (varadero),medprocner,qwen3b,0,3619,3526,2574,600,0,352,0
+pad_right_sorted,Pad right (varadero),medprocner,qwen3b,2,3619,3425,2511,581,0,333,0
+pad_right_sorted,Pad right (varadero),symptemist,llama3b,0,3104,2703,1694,481,0,528,0
+pad_right_sorted,Pad right (varadero),symptemist,llama3b,1,3104,2450,1573,441,0,436,0
+pad_right_sorted,Pad right (varadero),symptemist,llama3b,2,3104,2618,1665,449,0,504,0
+pad_right_sorted,Pad right (varadero),symptemist,qwen3b,0,3104,3115,1940,555,0,620,0
+pad_right_sorted,Pad right (varadero),symptemist,qwen3b,1,3104,3279,2035,599,0,645,0
+pad_right_sorted,Pad right (varadero),symptemist,qwen3b,2,3104,3302,2052,580,0,670,0
+pad_left_sorted,Pad left (varadero),distemist,llama3b,0,2598,2451,1785,399,0,267,0
+pad_left_sorted,Pad left (varadero),distemist,llama3b,1,2598,2498,1814,399,0,285,0
+pad_left_sorted,Pad left (varadero),distemist,llama3b,2,2598,2493,1787,417,0,289,0
+pad_left_sorted,Pad left (varadero),distemist,qwen3b,0,2598,2568,1853,404,0,311,0
+pad_left_sorted,Pad left (varadero),distemist,qwen3b,1,2598,2647,1867,433,0,347,0
+pad_left_sorted,Pad left (varadero),distemist,qwen3b,2,2598,2655,1850,428,0,377,0
+pad_left_sorted,Pad left (varadero),medprocner,llama3b,0,3619,3708,2725,642,0,341,0
+pad_left_sorted,Pad left (varadero),medprocner,llama3b,1,3619,3683,2703,648,0,332,0
+pad_left_sorted,Pad left (varadero),medprocner,llama3b,2,3619,3755,2724,661,0,370,0
+pad_left_sorted,Pad left (varadero),medprocner,qwen3b,0,3619,3730,2704,651,0,375,0
+pad_left_sorted,Pad left (varadero),medprocner,qwen3b,2,3619,3715,2710,634,0,371,0
+pad_left_sorted,Pad left (varadero),symptemist,llama3b,0,3104,3302,2094,584,0,624,0
+pad_left_sorted,Pad left (varadero),symptemist,llama3b,1,3104,3188,2088,559,0,541,0
+pad_left_sorted,Pad left (varadero),symptemist,llama3b,2,3104,3272,2112,556,0,604,0
+pad_left_sorted,Pad left (varadero),symptemist,qwen3b,0,3104,3228,2018,576,0,634,0
+pad_left_sorted,Pad left (varadero),symptemist,qwen3b,1,3104,3295,2051,593,0,651,0
+pad_left_sorted,Pad left (varadero),symptemist,qwen3b,2,3104,3276,2043,575,0,658,0

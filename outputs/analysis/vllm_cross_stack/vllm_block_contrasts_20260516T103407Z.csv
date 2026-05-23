@@ -1,0 +1,25 @@
+contrast_id,contrast_label,split,dataset,dataset_label,model,model_label,n_seeds,mean_delta_f1,sd_delta_f1
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),dev,distemist,DisTEMIST,llama3b,Llama-3B,3,-0.000699999999999997,0.0016093476939431
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),dev,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,1,0.0027000000000000357,0.0
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),dev,medprocner,MedProcNER,llama3b,Llama-3B,3,0.00023333333333334463,0.0014502873278538135
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),dev,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,2,-0.00040000000000001146,0.0007071067811865482
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),dev,symptemist,SympTEMIST,llama3b,Llama-3B,2,0.00264999999999993,0.0027577164466275456
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),dev,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,1,-0.0017000000000000348,0.0
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),test,distemist,DisTEMIST,llama3b,Llama-3B,3,0.0003666666666666633,0.00128970280814346
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),test,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,1,0.0024999999999999467,0.0
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),test,medprocner,MedProcNER,llama3b,Llama-3B,3,0.00023333333333334463,0.0017473789896107514
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),test,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,2,0.0009000000000000119,0.0
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),test,symptemist,SympTEMIST,llama3b,Llama-3B,2,0.0015499999999999958,0.00035355339059331333
+vllm_concurrent_low_minus_serial,Concurrent-low (8) $-$ serial (1),test,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,1,-0.0013999999999999568,0.0
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),dev,distemist,DisTEMIST,llama3b,Llama-3B,3,-0.0009666666666666712,0.0012583057392117633
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),dev,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,1,0.0020000000000000018,0.0
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),dev,medprocner,MedProcNER,llama3b,Llama-3B,3,-0.0003666666666666263,0.0011676186592091138
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),dev,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,2,0.00014999999999998348,0.0010606601717798615
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),dev,symptemist,SympTEMIST,llama3b,Llama-3B,2,-5.0000000000050004e-05,0.0004949747468306073
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),dev,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,1,0.0041999999999999815,0.0
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),test,distemist,DisTEMIST,llama3b,Llama-3B,3,0.0009000000000000489,0.0022649503305812034
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),test,distemist,DisTEMIST,qwen3b,Qwen2.5-3B,1,0.0022999999999999687,0.0
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),test,medprocner,MedProcNER,llama3b,Llama-3B,3,0.0011333333333333566,0.001457166199626257
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),test,medprocner,MedProcNER,qwen3b,Qwen2.5-3B,2,0.001050000000000051,0.00035355339059331333
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),test,symptemist,SympTEMIST,llama3b,Llama-3B,2,0.0013500000000000734,0.0013435028842544493
+vllm_concurrent_minus_serial,Concurrent (64) $-$ serial (1),test,symptemist,SympTEMIST,qwen3b,Qwen2.5-3B,1,-0.0032999999999999696,0.0

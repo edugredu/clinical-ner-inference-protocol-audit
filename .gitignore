@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+
+# Virtual environments and local caches.
+.venv*/
+.cache/
+
+# Model weights, checkpoints, and trainer state are distributed separately.
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoint*/
+checkpoints/
+selectedModels/
+trainer_state.json
+optimizer.pt
+scheduler.pt
+
+# Source datasets and generated training variants are not redistributed here.
+data/raw/
+data/processed/
+data/teacher_outputs/
+data/variants/
+configs/datasets/*_zenodo/
+configs/datasets/symptemist-complete_*/
+
+# The full raw run archive is restored here when needed, but is too large for Git.
+outputs/runs/*
+!outputs/runs/README.md
