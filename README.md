@@ -1,8 +1,8 @@
-# Silent Inference Confounds in Clinical NER: Right-Padded Batched Generation Shifts Strict-Span Scores
+# Silent Inference Confounds in Spanish Clinical NER: Right-Padded Batched Generation Shifts Strict-Span Scores
 
 Code and frozen results supporting the paper:
 
-> **Silent Inference Confounds in Clinical NER: Right-Padded Batched Generation Shifts Strict-Span Scores**  
+> **Silent Inference Confounds in Spanish Clinical NER: Right-Padded Batched Generation Shifts Strict-Span Scores**  
 > Eduardo Grande — University of Alicante  
 > *Journal of Biomedical Informatics (under review)*
 
