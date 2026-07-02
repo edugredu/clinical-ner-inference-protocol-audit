@@ -1,10 +1,10 @@
-# Silent Inference Confounds in Spanish Clinical NER: Right-Padded Batched Generation Shifts Strict-Span Scores
+# Inference-Time Padding Configuration Confounds the Evaluation of Generative Spanish Clinical NER
 
 Code and frozen results supporting the paper:
 
-> **Silent Inference Confounds in Spanish Clinical NER: Right-Padded Batched Generation Shifts Strict-Span Scores**  
+> **Inference-Time Padding Configuration Confounds the Evaluation of Generative Spanish Clinical NER**  
 > Eduardo Grande — University of Alicante  
-> *Journal of Biomedical Informatics (under review)*
+> *Journal of Medical Systems (under review)*
 
 ## What this repo contains
 
